@@ -9,6 +9,8 @@ body{
 	}
 
 	> #gameCanvas{
+		position: relative;
+		z-index: 2;
 	    border: 3px solid black;
 	    display: block;
 	    margin: 20px auto;
@@ -88,7 +90,6 @@ body{
 		top: 0;
 	    left: 50%;
 	    transform: translate(-50%, 0);
-		z-index: -1;
 
 		> #selectedMode{
 			position: absolute;
